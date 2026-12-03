@@ -74,9 +74,10 @@
         </li>
         <li>
           <strong>Google Calendar (<code>calendar.events.owned</code>)</strong>: Used solely to
-          create, update, and delete procedure visit reminders on calendars you own when you enable
-          visit sync. By default, patient names are omitted from calendar event titles for privacy
-          unless you explicitly opt in.
+          read, create, update, and delete Smilance-owned procedure visit reminders on calendars you
+          own when you enable visit sync (including checking for slot conflicts across your
+          Smilance-created events). By default, patient names are omitted from calendar event titles
+          for privacy unless you explicitly opt in.
         </li>
       </ul>
 
@@ -89,9 +90,11 @@
           target="_blank"
           rel="noopener noreferrer"
           >Google API Services User Data Policy</a
-        >, including the Limited Use requirements. Google OAuth access tokens are held strictly in
-        memory during your active session and are never shared with third parties, sold, or used for
-        advertising.
+        >, including the Limited Use requirements. Short-lived Google OAuth access tokens (~50
+        minutes) are held in memory during your active session, or cached locally on your own device
+        in browser storage solely when you keep <strong>Keep Google connected on this device</strong>
+        enabled, and are never transmitted to any Smilance server, shared with third parties, sold,
+        or used for advertising.
       </p>
 
       <h2>4. Contact &amp; Data Deletion</h2>
